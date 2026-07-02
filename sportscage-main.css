@@ -2,11 +2,13 @@
   --green: #016a1b;
 }
 
-.title.mt-0.mb-1 {
-  color: var(--green) !important;
+.trending-now-section .card {
+  border: none;
 }
 
-
+.trending-now-section .card-body{
+  padding-top: 5px;
+}
 
 @media (min-width:992px) {
   .mainnav .topnav>li.group-navigation-list {}
