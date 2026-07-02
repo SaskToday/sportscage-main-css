@@ -866,7 +866,7 @@ hr#details-shares {
 
 @media (min-width:992px) {
   .widget-cards .card {
-    border-bottom: 1px solid #e8e8e8;
+    /* border-bottom: 1px solid #e8e8e8; */
     border-radius: 0
   }
 
