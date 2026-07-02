@@ -964,6 +964,10 @@ header .avatar.theme-bg,
   #leaderboard-container {
     padding: 20px 0 10px 0px !important
   }
+
+  .carousel .card {
+            flex: 0 0 60vw;
+        }
 }
 
 .btn-primary {
