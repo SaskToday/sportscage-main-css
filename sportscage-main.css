@@ -1098,3 +1098,16 @@ a:focus,
 .section-table .section-td img {
   border-radius: 4px;
 }
+/* HockeyTech scoreboard: reserve its space before the JS injects it (prevents layout shift).
+   Heights match the rendered scoreboard: 118px desktop, 147px at <=640px. */
+#body-container:not(:has(> #sc-ht-scoreboard))::before {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: 118px;
+  background: #0f1c13;
+  border-bottom: 1px solid #014814;
+}
+@media (max-width: 640px) {
+  #body-container:not(:has(> #sc-ht-scoreboard))::before { height: 147px; }
+}
