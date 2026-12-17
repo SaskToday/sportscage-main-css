@@ -687,39 +687,6 @@ hr#details-shares {
   }
 }
 
-/* Poll question only. Same size steps as .card-list .card-title. */
-.widget-poll .card .poll {
-  container-type: inline-size
-}
-
-.widget-poll .poll-form>fieldset>legend.legend-plain {
-  font-weight: 600;
-  letter-spacing: -.02em;
-  line-height: 1.2;
-  color: #333
-}
-
-@container (max-width:400px) {
-  .widget-poll .poll-form>fieldset>legend.legend-plain {
-    font-size: 16px;
-    color: #333
-  }
-}
-
-@container (min-width:401px) and (max-width:992px) {
-  .widget-poll .poll-form>fieldset>legend.legend-plain {
-    font-size: 1.25em;
-    color: #333
-  }
-}
-
-@container (min-width:992px) {
-  .widget-poll .poll-form>fieldset>legend.legend-plain {
-    font-size: 16px;
-    color: #333
-  }
-}
-
 @media (min-width:680px) {
   .col-md-4 {
     padding-left: 15px
